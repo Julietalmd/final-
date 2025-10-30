@@ -1,0 +1,85 @@
+.login-container {
+  max-width: 450px;
+  margin: 100px auto; /* margen para no quedar debajo del header */
+  padding: 30px;
+  background: white; /* mismo fondo que las tablas */
+  border-radius: 12px;
+  box-shadow: 0 4px 12px hwb(64 41% 18% / 0.973);
+  text-align: center;
+  font-family: 'Bebas Neue', 'Courier New', sans-serif;
+  font-weight: bold;
+}
+
+.login-container h2 {
+  margin-bottom: 25px;
+  color: #409da9; /* celeste más oscuro como header de tabla */
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  text-align: left;
+}
+
+.login-form label {
+  font-weight: 900;         /* mucho más gruesa */
+  color: #333;
+  margin-bottom: 6px;       /* espacio con el input */
+  font-size: 1rem;
+  display: block;           /* hace que quede arriba del input */
+  text-transform: uppercase; /* opcional: todo en mayúsculas */
+  letter-spacing: 0.5px;    /* un poquito más de espacio entre letras */
+}
+
+
+.login-form input {
+  width: 100%;             /* ocupa todo el ancho disponible */
+  padding: 14px 16px;       /* más grande y cómodo */
+  font-size: 1rem;
+  border: 1px solid #00cfff;
+  border-radius: 8px;
+  transition: 0.3s;
+  box-sizing: border-box;   /* asegura que padding no rompa el ancho */
+  display: block;           /* para que respete el width */
+}
+
+.login-form input:focus {
+  border-color: #e9dc64;
+  outline: none;
+  box-shadow: 0 0 5px rgba(233, 220, 100, 0.5);
+}
+
+/* Botón igual que los de reservas */
+.login-form button {
+  padding: 12px;
+  background-color: #00cfff;
+  border: none;
+  color: white;
+  font-weight: bold;
+  font-family: 'Bebas Neue', 'Courier New', sans-serif;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1.2rem;
+  transition: 0.3s all;
+}
+
+.login-form button:hover {
+  background-color: #ffeb3b;
+  color: #00cfff;
+}
+
+.login-container p {
+  margin-top: 18px;
+  font-size: 14px;
+  color: #555;
+}
+
+.login-container .link {
+  color: #00cfff;
+  cursor: pointer;
+  text-decoration: underline;
+  font-weight: bold;
+}

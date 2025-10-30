@@ -1,0 +1,513 @@
+/* === Estilo general === */
+.usuarios-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e8fff1, #dff8ff);
+  padding: 40px 60px;
+  font-family: "Poppins", sans-serif;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* === Título principal === */
+.usuarios-title {
+  text-align: center;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #198754;
+  margin-bottom: 40px;
+}
+
+/* === Barra de búsqueda === */
+.usuarios-toolbar {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-bottom: 25px;
+  width: 100%;
+  max-width: 1200px;
+}
+
+.usuarios-search {
+  width: 100%;
+  max-width: 400px;
+  padding: 10px 15px;
+  border-radius: 12px;
+  border: 2px solid #a2e5d0;
+  background-color: #f9fffb;
+  font-size: 16px;
+}
+
+/* Contenedor de la tabla (para alinear con la barra de búsqueda) */
+.usuarios-table-container {
+  width: 100%;
+  max-width: 1200px;
+}
+
+/* === Tabla === */
+.usuarios-table {
+  background-color: white;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 128, 128, 0.1);
+  width: 100%;
+}
+
+.usuarios-table th {
+  background: linear-gradient(90deg, #5ac8a5, #66d1ef);
+  color: white;
+  font-weight: 600;
+  text-align: center;
+  padding: 12px;
+  font-size: 15px;
+}
+
+.usuarios-table td {
+  vertical-align: middle;
+  text-align: center;
+  font-size: 14px;
+  color: #333;
+}
+
+/* === Estados === */
+.estado {
+  padding: 5px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  text-transform: capitalize;
+}
+
+.estado.activo {
+  background-color: #c8f7dc;
+  color: #198754;
+}
+
+.estado.pendiente {
+  background-color: #fff5d1;
+  color: #b8860b;
+}
+
+.estado.suspendido {
+  background-color: #ffcccc;
+  color: #990000;
+}
+
+.estado.rechazado {
+  background-color: #ffd6d6;
+  color: #a12a2a;
+}
+
+/* === Spinner === */
+.spinner-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+  color: #198754;
+}
+
+/* * ==================================================
+ * === ⬇️ ESTILOS PARA EL MODAL ÚNICO ⬇️ ===
+ * ==================================================
+*/
+
+/* Estilos generales del modal */
+.modal-content {
+  border-radius: 16px;
+  border: none;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.modal-header {
+  background: linear-gradient(90deg, #5ac8a5, #66d1ef);
+  color: white;
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+  justify-content: center;
+}
+
+.modal-title {
+  font-weight: 600;
+  text-align: center;
+}
+
+.modal-body {
+  background-color: #f9fffb;
+  padding: 25px 40px;
+  text-align: left;
+}
+
+/* Modal de detalles grande (para que no sea tan angosto) */
+.modal-dialog.usuario-detalle-modal {
+  max-width: 800px;
+}
+
+/* Botones de acción dentro del modal */
+.detail-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.modal-user-name {
+  color: #198754;
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.familiares-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  color: #198754;
+}
+
+/* === Colores de botones personalizados === */
+.btn-success {
+  background-color: #5ac8a5 !important;
+  border: none !important;
+}
+
+.btn-success:hover {
+  background-color: #48b495 !important;
+}
+
+.btn-warning {
+  background-color: #ffc107 !important;
+  border: none !important;
+}
+
+.btn-warning:hover {
+  background-color: #e0a800 !important;
+}
+
+
+/* ===== HEADER PRINCIPAL (Sin cambios) ===== */
+.clinic-header {
+  width: 100%;
+  background-color: #409da9;
+  box-shadow: 0 4px 12px rgba(3, 214, 242, 0.826);
+  padding: 3px 0;
+  font-family: 'Bebas Neue', 'Courier New', sans-serif;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+.header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+.header-logo a {
+  color: white;
+  font-size: 1.7rem;
+  font-weight: bold;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  position: relative;
+}
+.services-section {
+  position: relative;
+}
+.services-btn {
+  color: white;
+  background: none;
+  border: none;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+.services-btn:hover {
+  color: #ffeb3b;
+}
+.services-menu {
+  position: absolute;
+  top: 40px;
+  right: 0;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0px 4px 8px rgba(93, 64, 55, 0.3);
+  display: flex;
+  flex-direction: column;
+  min-width: 180px;
+  overflow: hidden;
+  animation: fadeIn 0.2s ease-in-out;
+  z-index: 999;
+}
+.services-menu a {
+  padding: 10px 14px;
+  text-align: left;
+  border: none;
+  background: none;
+  color: #333;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+.services-menu a:hover {
+  background-color: #f1f8e9;
+}
+.user-section {
+  position: relative;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+.user-photo {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 8px;
+  border: 2px solid #fff;
+}
+.user-name {
+  color: #ffeb3b;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+.dropdown-menu {
+  position: absolute;
+  top: 50px;
+  right: 0;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0px 4px 8px rgba(93, 64, 55, 0.3);
+  display: flex;
+  flex-direction: column;
+  min-width: 180px;
+  overflow: hidden;
+  animation: fadeIn 0.2s ease-in-out;
+  z-index: 999;
+}
+.dropdown-menu a,
+.dropdown-menu button {
+  padding: 10px 14px;
+  text-align: left;
+  border: none;
+  background: none;
+  color: #333;
+  font-size: 0.95rem;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.dropdown-menu a:hover,
+.dropdown-menu button:hover {
+  background-color: #f1f8e9;
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@media (max-width: 768px) {
+  .header-content {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .header-right {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .user-section {
+    margin-top: 6px;
+  }
+  .user-name {
+    font-size: 1rem;
+  }
+}
+
+/* ===== MARGEN PARA EL BODY ===== */
+body {
+  margin-top: 80px; 
+}
+
+/* * SOLUCIÓN AL BUG DEL PADDING DE BOOTSTRAP
+ * Esto evita que el body "salte" o que el modal
+ * se mueva a un costado al aparecer.
+*/
+body.modal-open {
+  padding-right: 0 !important;
+}
+
+/* ===== HOME Y CALENDARIO (Sin cambios) ===== */
+.home-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  justify-content: flex-start; 
+  padding: 20px;
+  background: linear-gradient(135deg, #a8e6cf, #dcedc1); 
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-sizing: border-box;
+}
+.home-container h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 2rem;
+  color: #5d4037; 
+  border-bottom: 3px solid #00bcd4; 
+  padding-bottom: 5px;
+}
+.table-container {
+  width: 100%;
+  max-width: 1000px; 
+  overflow-x: auto; 
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0px 4px 8px rgba(93, 64, 55, 0.3); 
+}
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.table thead {
+  background-color: #00bcd4; 
+  color: white;
+  text-align: center;
+  font-weight: bold;
+}
+.table tbody tr {
+  transition: background-color 0.3s ease;
+}
+.table tbody tr:nth-child(even) {
+  background-color: #f1f8e9; 
+}
+.table tbody tr:nth-child(odd) {
+  background-color: #ffffff;
+}
+.table tbody tr:hover {
+  background-color: #ffe0b2; 
+}
+.table td, 
+.table th {
+  text-align: center;
+  padding: 12px;
+}
+@media (max-width: 600px) {
+  .home-container h1 {
+    font-size: 1.5rem;
+  }
+  .table td,
+  .table th {
+    padding: 8px;
+    font-size: 0.9rem;
+  }
+}
+.turcaps-panel-principal {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(93, 64, 55, 0.2);
+  width: 90%;
+  max-width: 1000px;
+  margin: 30px auto;
+}
+.turcaps-panel-principal h2 {
+  color: #5d4037; 
+  margin-bottom: 20px;
+}
+.turcaps-header {
+  background-color: #a8e6cf; 
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+.paneles-fecha-hora {
+  display: flex;
+  gap: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #dcedc1; 
+}
+.panel-fecha {
+  flex: 1.5; 
+  min-width: 300px;
+}
+.panel-hora {
+  flex: 1;
+  padding-left: 30px;
+  border-left: 1px solid #dcedc1;
+}
+.calendario-contenedor {
+  padding: 15px 0;
+}
+.rdp-caption_label {
+  font-weight: bold;
+  color: #5d4037; 
+  font-size: 1.1rem;
+}
+.rdp-nav_button {
+  color: #00bcd4; 
+  border: none;
+  padding: 5px;
+}
+.rdp-head_cell {
+  color: #00bcd4; 
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+.rdp-day {
+  width: 36px;
+  height: 36px;
+  font-size: 0.95rem;
+  color: #5d4037; 
+  border-radius: 50%; 
+  transition: background-color 0.2s, color 0.2s;
+}
+.rdp-day_outside {
+  color: #ccc;
+}
+.rdp-day_selected {
+  background-color: #00bcd4 !important; 
+  color: white !important;
+  font-weight: bold;
+}
+.rdp-day:not(.rdp-day_selected):not(.rdp-day_disabled):hover {
+  background-color: #dcedc1; 
+  border-radius: 50%;
+}
+.lista-horarios {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.boton-hora {
+  background-color: #f1f8e9; 
+  color: #5d4037;
+  border: 1px solid #dcedc1;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s, transform 0.1s;
+}
+.boton-hora:hover {
+  background-color: #ffe0b2; 
+}
+.boton-hora.seleccionada {
+  background-color: #00bcd4; 
+  color: white;
+  font-weight: bold;
+}

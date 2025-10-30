@@ -1,0 +1,58 @@
+.adminhome-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #c71010, #0daea6);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.adminhome-title {
+  font-size: 2.2rem;
+  font-weight: bold;
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+.adminhome-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  width: 100%;
+  max-width: 800px;
+}
+
+.adminhome-card {
+  background: rgba(161, 184, 13, 0.843);
+  border: 1px solid rgba(180, 17, 17, 0.708);
+  border-radius: 20px;
+  padding: 40px 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 6px 18px rgba(95, 205, 248, 0.676);
+}
+
+.adminhome-card:hover {
+  transform: translateY(-6px);
+  background: rgba(112, 255, 116, 0.788);
+  box-shadow: 0 10px 25px rgba(23, 82, 110, 0.842);
+}
+
+.adminhome-icon {
+  margin-bottom: 15px;
+}
+
+.adminhome-card-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.adminhome-card-text {
+  font-size: 0.9rem;
+  color: #cb1818;
+  margin-top: 8px;
+}

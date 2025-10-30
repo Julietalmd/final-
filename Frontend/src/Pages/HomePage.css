@@ -1,0 +1,215 @@
+/* Contenedor principal */
+.home-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* centra horizontalmente */
+  justify-content: flex-start; /* contenido arriba */
+  padding: 20px;
+  background: linear-gradient(135deg, #a8e6cf, #dcedc1); /* verde manzana suave */
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-sizing: border-box;
+}
+
+/* Título */
+.home-container h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 2rem;
+  color: #5d4037; /* marrón oscuro */
+  border-bottom: 3px solid #00bcd4; /* celeste */
+  padding-bottom: 5px;
+}
+
+/* Contenedor de la tabla */
+.table-container {
+  width: 100%;
+  max-width: 1000px; /* ancho máximo centrado */
+  overflow-x: auto; /* scroll horizontal si se achica */
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0px 4px 8px rgba(93, 64, 55, 0.3); /* marrón suave */
+}
+
+/* Tabla */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Encabezados */
+.table thead {
+  background-color: #00bcd4; /* celeste */
+  color: white;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* Filas */
+.table tbody tr {
+  transition: background-color 0.3s ease;
+}
+
+.table tbody tr:nth-child(even) {
+  background-color: #f1f8e9; /* verde manzana muy claro */
+}
+
+.table tbody tr:nth-child(odd) {
+  background-color: #ffffff;
+}
+
+.table tbody tr:hover {
+  background-color: #ffe0b2; /* marrón/anaranjado suave */
+}
+
+/* Celdas */
+.table td, 
+.table th {
+  text-align: center;
+  padding: 12px;
+}
+
+/* Responsive: reducir texto en pantallas chicas */
+@media (max-width: 600px) {
+  .home-container h1 {
+    font-size: 1.5rem;
+  }
+
+  .table td,
+  .table th {
+    padding: 8px;
+    font-size: 0.9rem;
+  }
+}
+/* ================================================= */
+/* ESTILOS ESPECÍFICOS PARA EL CALENDARIO Y TURNOS   */
+/* ================================================= */
+
+/* Contenedor principal de la sección de turnos (para TurcapsPage) */
+.turcaps-panel-principal {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(93, 64, 55, 0.2);
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+/* Título y subtítulos de la sección */
+.turcaps-panel-principal h2 {
+    color: #5d4037; /* Marrón oscuro */
+    margin-bottom: 20px;
+}
+
+.turcaps-header {
+    background-color: #a8e6cf; /* Verde manzana suave */
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Contenedor de Fecha y Hora */
+.paneles-fecha-hora {
+    display: flex;
+    gap: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #dcedc1; /* Separador sutil */
+}
+
+/* Panel de Fecha (izquierdo) */
+.panel-fecha {
+    flex: 1.5; /* Más espacio para el calendario */
+    min-width: 300px;
+}
+
+/* Panel de Horarios (derecho) */
+.panel-hora {
+    flex: 1;
+    padding-left: 30px;
+    border-left: 1px solid #dcedc1;
+}
+
+/* --- ESTILOS DE REACT-DAY-PICKER --- */
+
+/* Contenedor del calendario */
+.calendario-contenedor {
+    padding: 15px 0;
+}
+
+/* Estilo del título del mes (October 2025) */
+.rdp-caption_label {
+    font-weight: bold;
+    color: #5d4037; /* Marrón oscuro */
+    font-size: 1.1rem;
+}
+
+/* Flechas de navegación */
+.rdp-nav_button {
+    color: #00bcd4; /* Celeste */
+    border: none;
+    padding: 5px;
+}
+
+/* Estilo de los días de la semana (Su, Mo, Tu, etc.) */
+.rdp-head_cell {
+    color: #00bcd4; /* Celeste */
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+/* Estilo base del número de día */
+.rdp-day {
+    width: 36px;
+    height: 36px;
+    font-size: 0.95rem;
+    color: #5d4037; /* Marrón oscuro para los días */
+    border-radius: 50%; /* Días en círculo */
+    transition: background-color 0.2s, color 0.2s;
+}
+
+/* Días de otros meses (atenuados) */
+.rdp-day_outside {
+    color: #ccc;
+}
+
+/* DÍA SELECCIONADO (El círculo azul de tu imagen) */
+.rdp-day_selected {
+    background-color: #00bcd4 !important; /* Celeste */
+    color: white !important;
+    font-weight: bold;
+}
+
+/* Hover en días no seleccionados */
+.rdp-day:not(.rdp-day_selected):not(.rdp-day_disabled):hover {
+    background-color: #dcedc1; /* Verde muy claro al pasar el mouse */
+    border-radius: 50%;
+}
+
+/* Estilos para Horarios */
+.lista-horarios {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.boton-hora {
+    background-color: #f1f8e9; /* Fondo claro */
+    color: #5d4037;
+    border: 1px solid #dcedc1;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s, transform 0.1s;
+}
+
+.boton-hora:hover {
+    background-color: #ffe0b2; /* Anaranjado suave al pasar el mouse */
+}
+
+.boton-hora.seleccionada {
+    background-color: #00bcd4; /* Celeste cuando está seleccionada */
+    color: white;
+    font-weight: bold;
+}

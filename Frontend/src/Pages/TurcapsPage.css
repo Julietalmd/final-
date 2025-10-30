@@ -1,0 +1,156 @@
+.turnos-container {
+  background-color: #b7ffb7;
+  min-height: 100vh;
+  padding: 40px 0;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.doctor-card {
+  background: #fff;
+  width: 80%;
+  margin: 0 auto;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.doctor-info {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.icono-doctor {
+  font-size: 40px;
+  background-color: #000;
+  color: #fff;
+  border-radius: 50%;
+  padding: 15px;
+}
+
+.detalles {
+  color: #555;
+  font-size: 14px;
+}
+
+.contenido-turnos {
+  background: #fff;
+  width: 80%;
+  margin: 30px auto;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.contenido-turnos h3 {
+  text-align: center;
+  color: #000;
+  margin-bottom: 5px;
+}
+
+.subtexto {
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.progreso {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.paso {
+  padding: 8px 16px;
+  border-radius: 6px;
+  background: #d9fcd9;
+  color: #666;
+  font-weight: 500;
+}
+
+.paso.activo {
+  background: #4169e1;
+  color: #fff;
+}
+
+.seleccion {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.columna {
+  width: 45%;
+  min-width: 300px;
+}
+
+.columna h4 {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.ayuda {
+  color: #4169e1;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.bloque-calendario {
+  background: #f8f8f8;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: inset 0px 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.lista-horarios {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+.lista-horarios li {
+  background: #e9ffe9;
+  border: 1px solid #a8e6a8;
+  margin-bottom: 8px;
+  padding: 8px;
+  border-radius: 6px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.lista-horarios li:hover {
+  background: #b7ffb7;
+}
+
+.mensaje-seleccion {
+  color: blue;
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.botones {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+
+.btn-anterior,
+.btn-siguiente {
+  background: #e0ffe0;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+  font-weight: 500;
+}
+
+.btn-anterior:hover,
+.btn-siguiente:hover {
+  background: #b7ffb7;
+}

@@ -1,0 +1,187 @@
+/* ===== HEADER PRINCIPAL ===== */
+.clinic-header {
+  width: 100%; /* Hace que el header ocupe todo el ancho de la pantalla */
+  background-color: #409da9; /* Color celeste principal del header */
+  box-shadow: 0 4px 12px rgba(3, 214, 242, 0.826); /* Sombra inferior para dar profundidad */
+  padding: 3px 0; /* Header finito (alto reducido) */
+  font-family: 'Bebas Neue', 'Courier New', sans-serif; /* Tipografía */
+  position: fixed; /* Fija el header en la parte superior al hacer scroll */
+  top: 0; /* Posición desde el borde superior */
+  left: 0; /* Alineación desde el borde izquierdo */
+  z-index: 1000; /* Asegura que quede por encima del resto del contenido */
+}
+
+/* ===== CONTENIDO DEL HEADER ===== */
+.header-content {
+  max-width: 1200px; /* Limita el ancho del contenido centrado */
+  margin: 0 auto; /* Centra horizontalmente */
+  display: flex; /* Usa flexbox para organizar los elementos */
+  align-items: center; /* Centra verticalmente los elementos */
+  justify-content: space-between; /* Separa el logo del resto de elementos */
+  padding: 0 20px; /* Espaciado interno horizontal */
+}
+
+/* ===== LOGO ===== */
+.header-logo a {
+  color: white; /* Color del texto del logo */
+  font-size: 1.7rem; /* Tamaño del texto del logo */
+  font-weight: bold; /* Texto en negrita */
+  text-decoration: none; /* Quita el subrayado del enlace */
+  letter-spacing: 1px; /* Espaciado entre letras */
+}
+
+/* ===== SECCIÓN DERECHA DEL HEADER ===== */
+.header-right {
+  display: flex; /* Flexbox para organizar servicios y usuario */
+  align-items: center; /* Centra verticalmente */
+  gap: 35px; /* 🔹 Aumenta el espacio entre “Servicios” y el usuario/iniciar sesión */
+  position: relative; /* Necesario para ubicar dropdowns de forma absoluta */
+}
+
+/* ===== BOTÓN SERVICIOS ===== */
+.services-section {
+  position: relative; /* Para posicionar su menú desplegable */
+}
+
+.services-btn {
+  color: white; /* Color del texto */
+  background: none; /* Sin fondo */
+  border: none; /* Sin borde */
+  font-size: 1.1rem; /* Tamaño de fuente del botón */
+  font-weight: bold; /* Texto en negrita */
+  cursor: pointer; /* Cambia el cursor a mano */
+  transition: color 0.3s; /* Suaviza el cambio de color al hacer hover */
+}
+
+.services-btn:hover {
+  color: #ffeb3b; /* Color amarillo al pasar el mouse */
+}
+
+/* ===== MENÚ DESPLEGABLE DE SERVICIOS ===== */
+.services-menu {
+  position: absolute; /* Se posiciona respecto a .services-section */
+  top: 40px; /* Se muestra un poco debajo del botón */
+  right: 0; /* Alineado al lado derecho */
+  background-color: white; /* Fondo blanco del menú */
+  border-radius: 10px; /* Bordes redondeados */
+  box-shadow: 0px 4px 8px rgba(93, 64, 55, 0.3); /* Sombra suave */
+  display: flex; /* Flexbox vertical */
+  flex-direction: column; /* Elementos apilados en columna */
+  min-width: 180px; /* Ancho mínimo del menú */
+  overflow: hidden; /* Oculta desbordes */
+  animation: fadeIn 0.2s ease-in-out; /* Animación al aparecer */
+  z-index: 999; /* Asegura que se vea sobre otros elementos */
+}
+
+.services-menu a {
+  padding: 10px 14px; /* Espaciado interno del enlace */
+  text-align: left; /* Texto alineado a la izquierda */
+  border: none; /* Sin borde */
+  background: none; /* Fondo transparente */
+  color: #333; /* Texto gris oscuro */
+  font-size: 0.95rem; /* Tamaño de fuente moderado */
+  text-decoration: none; /* Quita subrayado */
+  transition: background 0.3s; /* Suaviza el cambio de fondo en hover */
+}
+
+.services-menu a:hover {
+  background-color: #f1f8e9; /* Fondo verde claro al pasar el mouse */
+}
+
+/* ===== SECCIÓN DEL USUARIO ===== */
+.user-section {
+  position: relative; /* Para posicionar el menú del usuario */
+  display: flex; /* Flexbox para imagen + nombre */
+  align-items: center; /* Centrado vertical */
+  cursor: pointer; /* Cursor de mano */
+}
+
+/* FOTO DEL USUARIO */
+.user-photo {
+  width: 36px; /* Tamaño del avatar */
+  height: 36px; /* Tamaño del avatar */
+  border-radius: 50%; /* Forma circular */
+  object-fit: cover; /* Mantiene proporciones al recortar */
+  margin-right: 8px; /* Espacio entre la foto y el nombre */
+  border: 2px solid #fff; /* Borde blanco decorativo */
+}
+
+/* NOMBRE DEL USUARIO */
+.user-name {
+  color: #ffeb3b; /* Color amarillo */
+  font-size: 1.1rem; /* Tamaño de texto */
+  font-weight: bold; /* Texto en negrita */
+}
+
+/* ===== MENÚ DESPLEGABLE DEL USUARIO ===== */
+.dropdown-menu {
+  position: absolute; /* Se muestra debajo del usuario */
+  top: 50px; /* Distancia desde el usuario */
+  right: 0; /* Alineado a la derecha */
+  background-color: white; /* Fondo blanco */
+  border-radius: 10px; /* Bordes redondeados */
+  box-shadow: 0px 4px 8px rgba(93, 64, 55, 0.3); /* Sombra */
+  display: flex; /* Flexbox vertical */
+  flex-direction: column; /* Columnas */
+  min-width: 180px; /* Ancho mínimo */
+  overflow: hidden; /* Oculta contenido que se salga */
+  animation: fadeIn 0.2s ease-in-out; /* Animación */
+  z-index: 999; /* Encima del resto */
+}
+
+.dropdown-menu a,
+.dropdown-menu button {
+  padding: 10px 14px; /* Espaciado interno */
+  text-align: left; /* Alineado a la izquierda */
+  border: none; /* Sin bordes */
+  background: none; /* Sin fondo */
+  color: #333; /* Texto gris oscuro */
+  font-size: 0.95rem; /* Tamaño de fuente */
+  text-decoration: none; /* Sin subrayado */
+  cursor: pointer; /* Cursor de mano */
+  transition: background 0.3s; /* Efecto hover */
+}
+
+.dropdown-menu a:hover,
+.dropdown-menu button:hover {
+  background-color: #f1f8e9; /* Fondo verde claro en hover */
+}
+
+/* ===== ANIMACIÓN GENERAL PARA LOS MENÚS ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0; /* Empieza transparente */
+    transform: translateY(-5px); /* Ligeramente arriba */
+  }
+  to {
+    opacity: 1; /* Termina visible */
+    transform: translateY(0); /* En su lugar */
+  }
+}
+
+/* ===== VERSIÓN RESPONSIVA ===== */
+@media (max-width: 768px) {
+  .header-content {
+    flex-direction: column; /* Cambia a vertical */
+    align-items: flex-start; /* Alinea a la izquierda */
+  }
+
+  .header-right {
+    flex-direction: column; /* Servicios y usuario en columna */
+    align-items: flex-start;
+    gap: 8px; /* Espacio entre ambos */
+  }
+
+  .user-section {
+    margin-top: 6px; /* Separación del usuario */
+  }
+
+  .user-name {
+    font-size: 1rem; /* Texto más pequeño */
+  }
+}
+
+/* ===== MARGEN PARA EL BODY ===== */
+body {
+  margin-top: 80px; /* Espacio debajo del header fijo */
+}
